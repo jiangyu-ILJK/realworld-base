@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 (2026-12-05)
+
+- Research companion updated to 75 chapters: M5 scale (1000 tools, 1000 cells),
+  open-ended goals (propose-fail-extend-cache loop), gap triage in the daemon,
+  and the NL -> machine-IR bridge (execution-verified lexicon).
+
 ## 0.1.5 (2026-12-05)
 
 - Research companion updated to 72 chapters: M1 x M3 synthesis (composition,
