@@ -15,6 +15,8 @@
   (end-to-end toy loop).
 - Tests: `tests/test_unified.py` covers discover, synthesize, repair and
   broken-task triage.
+- Research companion updated to 82 chapters (gate audit, depth probe,
+  self-invented diagnostics, adversarial self-play).
 
 ## 0.1.6 (2026-12-05)
 
