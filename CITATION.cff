@@ -13,7 +13,7 @@ authors:
 repository-code: "https://github.com/jiangyu-ILJK/realworld-base"
 url: "https://github.com/jiangyu-ILJK/realworld-base"
 license: MIT
-version: "0.1.2"
+version: "0.1.3"
 date-released: "2026-12-05"
 keywords:
   - capability acquisition

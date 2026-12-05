@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 (2026-12-05)
+
+- Research companion updated: self-tasks/probes (3.16), M1/M4 status (3.17),
+  roadmap status, and the stale-reuse correction.
+
 ## 0.1.2 (2026-12-05)
 
 - Strip UTF-8 BOM from edited files (fixes CI install of 0.1.1).
