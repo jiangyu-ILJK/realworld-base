@@ -1,4 +1,4 @@
-# Realworld Base
+﻿# Realworld Base
 
 **A 10 KB loop for capability acquisition in unknown worlds — no LLM, no gradients.**
 
@@ -64,7 +64,7 @@ a falsifier.
 ## Citation
 
 If you use this, cite the repository and the companion report
-(`REPORT.md`, 61 experiments, including negative results).
+(`research/REPORT.md`, 61 experiments, including negative results).
 
 ## License
 

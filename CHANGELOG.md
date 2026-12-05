@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-05)
+
+- Add `research/` companion: `PAPER.md`, `REPORT.md` (61 experiments), index.
+- Point README/REPRODUCE at the bundled research documents.
+
 ## 0.1.0 (2026-12-05)
 
 Initial public base.

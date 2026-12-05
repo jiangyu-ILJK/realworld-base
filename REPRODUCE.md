@@ -1,4 +1,4 @@
-# Reproduce
+﻿# Reproduce
 
 All commands assume the repository root and Python >= 3.10.
 
@@ -53,8 +53,8 @@ predict_budget(1.0)    # 1
 
 ## 3. Companion experiment numbers
 
-The full study lives in the companion report (`REPORT.md`, 61 experiments) and
-`PAPER.md`. Numbers below are the ones the base repository is extracted from;
+The full study lives in the companion report (`research/REPORT.md`, 61 experiments) and
+`research/PAPER.md`. Numbers below are the ones the base repository is extracted from;
 they are included so a reader can see what the loop was validated on, not as a
 benchmark.
 
