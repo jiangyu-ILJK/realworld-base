@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Realworld Base"
+abstract: >-
+  A 10 KB, zero-dependency loop for capability acquisition in unknown worlds:
+  discover what a world offers, practice on simple tasks, gate what the agent can
+  actually do, and persist capabilities, budgets, and negative knowledge in one
+  file. No LLM in the core, no gradients.
+authors:
+  - family-names: "ILJK"
+    given-names: "Jiangyu"
+    alias: "jiangyu-ILJK"
+repository-code: "https://github.com/jiangyu-ILJK/realworld-base"
+url: "https://github.com/jiangyu-ILJK/realworld-base"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-05"
+keywords:
+  - capability acquisition
+  - world model
+  - agent
+  - no-LLM
+  - discovery
