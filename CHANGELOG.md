@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 (2026-12-05)
+
+- Research companion: M2 skill transfer (snapshot policy, 0.30 -> 0.00 damage),
+  M3 language-as-thought (order 1.00 vs 0.00, composition 1.00 vs 0.38,
+  machine-language mapping opcode 5/5 + atoms 7/7, nested 8/8).
+
 ## 0.1.3 (2026-12-05)
 
 - Research companion updated: self-tasks/probes (3.16), M1/M4 status (3.17),
