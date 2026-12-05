@@ -1,4 +1,4 @@
-﻿# Reproduce
+# Reproduce
 
 All commands assume the repository root and Python >= 3.10.
 

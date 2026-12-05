@@ -1,4 +1,4 @@
-﻿# Realworld Base
+# Realworld Base
 
 **A 10 KB loop for capability acquisition in unknown worlds — no LLM, no gradients.**
 

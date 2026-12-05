@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 (2026-12-05)
+
+- Strip UTF-8 BOM from edited files (fixes CI install of 0.1.1).
+
 ## 0.1.1 (2026-12-05)
 
 - Add `research/` companion: `PAPER.md`, `REPORT.md` (61 experiments), index.
