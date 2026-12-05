@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5 (2026-12-05)
+
+- Research companion updated to 72 chapters: M1 x M3 synthesis (composition,
+  depth-3 pruning, chunking, parameterized multi-slot macros), M5 autonomy
+  (single- and cross-world goal selection), gap triage in the daemon, and the
+  newkinds retest (0.000 -> 0.999 with task fix + candidate variants).
+
 ## 0.1.4 (2026-12-05)
 
 - Research companion: M2 skill transfer (snapshot policy, 0.30 -> 0.00 damage),
