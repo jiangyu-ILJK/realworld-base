@@ -40,16 +40,35 @@ class TestUnified(unittest.TestCase):
         self.assertTrue(out["ok"])
         self.assertEqual(out["skeleton"], ["inc", "dbl"])
 
-    def test_depth3_needs_repair(self):
+    def test_depth_probe_finds_deeper(self):
         target = lambda x: -((x + 1) * 2)  # noqa: E731
-        out = self.agent.fit("deep", data(target), data(target, n=12, seed=2))
+        out = self.agent.fit("deep", data(target), data(target, n=12,
+                                                       seed=2))
+        self.assertTrue(out["ok"])
+        self.assertEqual(out["skeleton"], ["inc", "dbl", "neg"])
+        self.assertEqual(out["via"], "depth_probe")
+
+    def test_repair_when_probe_disabled(self):
+        agent = UnifiedAgent(self.path + ".noprobe", probe=False)
+        agent.register("inc", lambda x: x + 1)
+        agent.register("dbl", lambda x: x * 2)
+        agent.register("neg", lambda x: -x)
+        target = lambda x: -((x + 1) * 2)  # noqa: E731
+        out = agent.fit("deep", data(target), data(target, n=12, seed=2))
         self.assertFalse(out["ok"])
-        repaired = self.agent.repair("deep", data(target),
-                                     data(target, n=12, seed=2))
+        repaired = agent.repair("deep", data(target),
+                                data(target, n=12, seed=2))
         self.assertTrue(repaired["ok"])
         self.assertEqual(repaired["skeleton"], ["inc", "dbl", "neg"])
-        gap = self.agent.state.known_gap("deep")
-        self.assertTrue(gap["resolved"])
+        self.assertTrue(agent.state.known_gap("deep")["resolved"])
+
+    def test_duplicate_conflict_is_broken(self):
+        train = [(1, 0), (1, 1), (2, 0), (3, 1), (4, 0), (5, 1)]
+        held = [(6, 0), (7, 1), (8, 0), (9, 1), (10, 0), (11, 1)]
+        out = self.agent.fit("dup", train, held)
+        self.assertFalse(out["ok"])
+        self.assertEqual(out["verdict"], "broken_task")
+        self.assertEqual(out["evidence"]["reason"], "duplicate_conflict")
 
     def test_broken_task_is_triaged(self):
         rng = random.Random(7)

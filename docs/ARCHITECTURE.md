@@ -53,6 +53,12 @@ primitives → programs (skeletons) → gate → capability table → gaps → r
 - `triage.py` classifies a failure as `broken_task`, `missing_primitive`, or
   `gate_too_strict` by comparing the best reference score against a
   shuffled-label baseline.
+- Before declaring a gap, two cheap checks run:
+  * **duplicate conflict** — the same input with two different labels means the
+    labels are broken, no search needed;
+  * **depth probe** — enumerate depth+1 programs (bounded) and require an exact
+    fit on train and held-out. Random labels fit N samples with probability
+    `1/L^N`, so a hit means "deeper synthesis needed", not "broken".
 - `repair()` retries with a larger synthesis depth; on success the recorded
   gap is marked resolved.
 

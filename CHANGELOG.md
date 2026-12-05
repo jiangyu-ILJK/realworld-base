@@ -5,6 +5,10 @@
 - Unified agent loop (`UnifiedAgent`): primitives → programs → capability
   table (skeleton + slots + evidence) → gate → gap triage → repair by
   increasing synthesis depth.
+- Gap triage now checks **duplicate conflicts** (same input, different label
+  → broken) and runs a bounded **depth probe** (exact fit at depth+1 on
+  train and held-out; random labels fit N samples with probability 1/L^N)
+  before declaring a task broken.
 - New modules: `capabilities.py` (CapabilityTable), `triage.py`
   (broken_task / missing_primitive / gate_too_strict), `unified.py`.
 - CLI: `realworld capabilities` (table summary) and `realworld demo`
