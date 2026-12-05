@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0 (2026-12-05)
+
+- Unified agent loop (`UnifiedAgent`): primitives → programs → capability
+  table (skeleton + slots + evidence) → gate → gap triage → repair by
+  increasing synthesis depth.
+- New modules: `capabilities.py` (CapabilityTable), `triage.py`
+  (broken_task / missing_primitive / gate_too_strict), `unified.py`.
+- CLI: `realworld capabilities` (table summary) and `realworld demo`
+  (end-to-end toy loop).
+- Tests: `tests/test_unified.py` covers discover, synthesize, repair and
+  broken-task triage.
+
 ## 0.1.6 (2026-12-05)
 
 - Research companion updated to 75 chapters: M5 scale (1000 tools, 1000 cells),

@@ -1,4 +1,4 @@
-"""Realworld Base — 最小 LWM 核心（可封装、可演进）
+﻿"""Realworld Base — 最小 LWM 核心（可封装、可演进）
 
 只包含四件事：
   Gate     有效性门控（非平凡 / 训练全对 / 留出达标）
@@ -11,7 +11,7 @@ import json
 import math
 import os
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 
 class Gate:

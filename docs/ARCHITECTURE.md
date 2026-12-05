@@ -38,6 +38,26 @@ discover → curriculum → solve → persist (always)
 
 Errors are recorded in `errors[]`; the loop never crashes on an adapter.
 
+## Unified agent — synthesis, evidence, triage
+
+`UnifiedAgent` (`unified.py`) closes the loop over *programs*:
+
+```
+primitives → programs (skeletons) → gate → capability table → gaps → repair
+```
+
+- `CapabilityTable` (`capabilities.py`) stores accepted skeletons plus the
+  slot values they were verified with and their evidence (tasks, accuracy).
+  Known skeletons are extended with primitives — chunking — so deeper tasks
+  become shallow again.
+- `triage.py` classifies a failure as `broken_task`, `missing_primitive`, or
+  `gate_too_strict` by comparing the best reference score against a
+  shuffled-label baseline.
+- `repair()` retries with a larger synthesis depth; on success the recorded
+  gap is marked resolved.
+
+Try it: `realworld demo` (toy world) and `realworld capabilities`.
+
 ## Adapters
 
 `discover / curriculum / solve` (+ optional `predict_budget`).
@@ -48,7 +68,10 @@ The core does not import adapters; examples are scripts, not package internals.
 | file | bytes |
 |---|---|
 | `core.py` | ~5.2 KB |
-| `cli.py` | ~1.5 KB |
-| `__init__.py` | ~0.2 KB |
+| `capabilities.py` | ~1.7 KB |
+| `triage.py` | ~0.6 KB |
+| `unified.py` | ~3.6 KB |
+| `cli.py` | ~2.5 KB |
+| `__init__.py` | ~0.3 KB |
 
 Everything else (worlds, LLM rendering, benchmarks) is outside and optional.

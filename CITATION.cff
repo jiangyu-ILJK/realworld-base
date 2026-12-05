@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Realworld Base"
 abstract: >-
@@ -13,7 +13,7 @@ authors:
 repository-code: "https://github.com/jiangyu-ILJK/realworld-base"
 url: "https://github.com/jiangyu-ILJK/realworld-base"
 license: MIT
-version: "0.1.6"
+version: "0.2.0"
 date-released: "2026-12-05"
 keywords:
   - capability acquisition
