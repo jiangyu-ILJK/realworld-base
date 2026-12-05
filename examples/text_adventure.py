@@ -68,12 +68,12 @@ class World:
 
 
 def parse_exits(obs):
-    line = [l for l in obs.splitlines() if l.startswith("exits:")][0]
+    line = [ln for ln in obs.splitlines() if ln.startswith("exits:")][0]
     return [d.strip() for d in line.split(":", 1)[1].split(",") if d.strip()]
 
 
 def parse_items(obs):
-    line = [l for l in obs.splitlines() if l.startswith("items:")][0]
+    line = [ln for ln in obs.splitlines() if ln.startswith("items:")][0]
     v = line.split(":", 1)[1].strip()
     return [] if v == "nothing" else [i.strip() for i in v.split(",")]
 

@@ -11,10 +11,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 sys.path.insert(0, ROOT)
 
-from realworld_base import Agent  # noqa: E402
-
 import examples.grid_world as grid  # noqa: E402
 import examples.text_adventure as text  # noqa: E402
+from realworld_base import Agent  # noqa: E402
 
 EXAMPLES = [text, grid]
 
