@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.3.0 (2026-12-07)
+
+- Research companion updated to 83 chapters: grounding and transfer, measured.
+  Four AGI criteria now carry numbers: few-shot new algorithms with a learned
+  prior (18/20 vs 11/20), three-level transfer (order −67% destructive
+  actions, schema −56% IO, knowledge −98.6% IO), continual learning
+  (coverage sets accuracy, abstraction sets cost), and self-set goals
+  (abstraction goals −42.5% IO vs +1 task for coverage goals).
+- New `docs/SYNTHESIS.md`: consolidated findings, mechanism inventory with
+  boundaries, three laws (strategy vs representation, coverage vs
+  abstraction, prior as ordering only), open problems, reproduction entry.
+- No API or behavior changes in `src/`; this release is the research
+  companion and documentation.
+
+
 ## 0.2.0 (2026-12-05)
 
 - Unified agent loop (`UnifiedAgent`): primitives → programs → capability
